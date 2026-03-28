@@ -48,7 +48,7 @@ Read these before running anything:
 Use the all-in-one script:
 
 ```bash
-git clone https://github.com/<your-username>/arch-dotfiles-bootstrap.git
+git clone https://github.com/3bdomo/arch-dotfiles-bootstrap.git
 cd arch-dotfiles-bootstrap
 chmod +x arch-bootstrap.sh
 ./arch-bootstrap.sh
@@ -93,6 +93,3 @@ doas -C /etc/doas.conf && echo "doas config OK"
 - Adjust key mappings in `/etc/keyd/default.conf` after install.
 - If you want to use `setup.sh`, add the missing `configs/` and `hypr-scripts/` assets first.
 
-## License
-
-Add a license file if you want explicit reuse terms (for example MIT).
